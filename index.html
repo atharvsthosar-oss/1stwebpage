@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A FASHION</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 40px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo img { display: block; height: 56px; width: auto; }
+    .header-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .nav-btn {
+      display: inline-block;
+      padding: 7px 12px;
+      border: none;
+      border-radius: 4px;
+      font-size: 13px;
+      text-decoration: none;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color .25s ease, color .25s ease;
+    }
+    .shop-btn {
+      padding: 8px 14px;
+      border: none;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 13px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .banner img { display: block; width: 100%; height: auto; }
+
+    .section { padding: 60px 40px; }
+    .section-title { font-family: Georgia, serif; font-size: 36px; margin-bottom: 15px; }
+
+    .about { text-align: center; padding: 30px 40px 20px; }
+    .about p, .intro { max-width: 700px; margin: 0 auto; font-size: 17px; line-height: 1.7; }
+
+    .explore { text-align: center; padding-top: 10px; }
+    .intro { margin-bottom: 30px; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; max-width: 1000px; margin: 0 auto; }
+    .product img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+
+    .conclusion { padding: 60px 40px; text-align: center; }
+    .conclusion p { font-size: 17px; line-height: 1.7; margin-bottom: 25px; }
+    .contact-table { width: 100%; max-width: 600px; margin: 0 auto; border-collapse: collapse; }
+    .contact-table th, .contact-table td { padding: 12px; text-align: left; border-bottom: 1px solid; }
+    .contact-table th { width: 35%; }
+
+    footer {
+      padding: 30px 40px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      header, .section, .conclusion, footer { padding-left: 20px; padding-right: 20px; }
+      .header-links { gap: 6px; }
+    }
+    .about p { animation: shine 4s linear infinite; background-size: 250% 100%; }
+    @keyframes shine {
+      0% { background-position: 100% 0; }
+      100% { background-position: -100% 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .about p { animation: none; background-image: none; color: #ffffff; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="#home"><img src="logo.png" alt="A FASHION logo"></a>
+    <div class="header-links">
+      <a class="nav-btn" href="#about">About</a>
+      <a class="nav-btn" href="#explore">Explore</a>
+      <a class="nav-btn" href="#contact">Contact</a>
+      <button class="shop-btn">SHOP NOW</button>
+    </div>
+  </header>
+
+  <section class="banner" id="home">
+    <img src="banner.png" alt="Models wearing A FASHION outfits in a black and white store">
+  </section>
+
+  <section class="section about" id="about">
+    <h2 class="section-title">About</h2>
+    <p>A FASHION was started with a simple idea: good clothing should be stylish, comfortable and affordable for everyone.</p>
+  </section>
+
+  <section class="section explore" id="explore">
+    <h2 class="section-title">Explore</h2>
+    <p class="intro">Our latest pieces.</p>
+    <div class="product-grid">
+      <figure class="product"><img src="hoodie.jpg" alt="Sweatshirt"></figure>
+      <figure class="product"><img src="bottom.jpg" alt="Trousers"></figure>
+      <figure class="product"><img src="shirt.jpg" alt="Shirts"></figure>
+    </div>
+  </section>
+
+  <section class="conclusion" id="contact">
+    <h2 class="section-title">Get in touch</h2>
+    <p>Questions about sizes, orders or collaborations? Reach out and we will reply within a day.</p>
+    <table class="contact-table">
+      <tr><th>Email</th><td><a href="mailto:atharvsthosar@gmail.com">atharvsthosar@gmail.com</a></td></tr>
+      <tr><th>Phone</th><td><a href="tel:+919370022350">+91 93700 22350</a></td></tr>
+      <tr><th>Address</th><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Ganesh+Nagar+Jalgaon+Khandesh+Maharashtra" target="_blank" rel="noopener">Ganesh Nagar, Jalgaon, Khandesh</a></td></tr>
+      <tr><th>Hours</th><td>Mon to Sat, 10 AM to 8 PM</td></tr>
+    </table>
+  </section>
+
+  <footer>
+    <span>© 2026 A FASHION. All rights reserved.</span>
+    <span>atharvsthosar@gmail.com</span>
+  </footer>
+
+</body>
+</html>
